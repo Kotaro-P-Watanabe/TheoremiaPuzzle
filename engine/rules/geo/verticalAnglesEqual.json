@@ -1,0 +1,13 @@
+{
+  "id": "geo.verticalAnglesEqual",
+  "premises": [
+    { "kind": "geo.verticalAngles", "args": ["$A","$O","$B","$C","$O","$D"] }
+  ],
+  "conclusions": [
+    { "kind": "geo.eqAngle", "args": ["$A","$O","$B","$C","$O","$D"] }
+  ],
+  "ja":{
+    "short":"対頂角相等",
+    "long":"対頂角は等しい。"
+  }
+}

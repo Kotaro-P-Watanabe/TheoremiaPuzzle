@@ -1,0 +1,15 @@
+{
+  "id": "geo.congruenceImpliesEqLength",
+  "premises": [
+    { "kind": "geo.congruence", "args": ["$A","$B","$C","$D","$E","$F"] }
+  ],
+  "conclusions": [
+    { "kind": "geo.eqLength", "args": ["$A","$B","$D","$E"] },
+    { "kind": "geo.eqLength", "args": ["$B","$C","$E","$F"] },
+    { "kind": "geo.eqLength", "args": ["$A","$C","$D","$F"] }
+  ],
+  "ja":{
+    "short":"合同の対応辺相等",
+    "long":"2つの三角形が合同ならば、対応する辺はそれぞれ等しい。"
+  }
+}

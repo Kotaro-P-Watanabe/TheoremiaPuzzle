@@ -1,0 +1,15 @@
+{
+  "id": "geo.sasCongruence",
+  "premises": [
+    { "kind": "geo.eqLength", "args": ["$A","$B","$D","$E"] },
+    { "kind": "geo.eqAngle", "args": ["$A","$B","$C","$D","$E","$F"] },
+    { "kind": "geo.eqLength", "args": ["$B","$C","$E","$F"] }
+  ],
+  "conclusions": [
+    { "kind": "geo.congruence", "args": ["$A","$B","$C","$D","$E","$F"] }
+  ],
+  "ja":{
+    "short":"2辺夾角相等の合同条件(SAS)",
+    "long":"2つの対応する辺とその間の角がそれぞれ等しいなら、その三角形は合同である。"
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "name": "theoremia",
+  "private": true,
+  "workspaces": ["engine", "puzzle"]
+}

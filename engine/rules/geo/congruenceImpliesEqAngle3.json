@@ -1,0 +1,15 @@
+{
+  "id": "geo.congruenceImpliesEqAngle3",
+  "premises": [
+    { "kind": "geo.congruence", "args": ["$A","$B","$C","$D","$E","$F"] }
+  ],
+  "conclusions": [
+    { "kind": "geo.eqAngle", "args": ["$B","$A","$C","$E","$D","$F"] },
+    { "kind": "geo.eqAngle", "args": ["$A","$B","$C","$D","$E","$F"] },
+    { "kind": "geo.eqAngle", "args": ["$A","$C","$B","$D","$F","$E"] }
+  ],
+  "ja":{
+    "short":"合同の対応角相等",
+    "long":"2つの三角形が合同ならば、対応する角はそれぞれ等しい。"
+  }
+}

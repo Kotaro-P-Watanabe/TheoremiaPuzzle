@@ -1,0 +1,13 @@
+{
+  "id": "geo.equalAnglesIsosceles",
+  "premises": [
+    { "kind": "geo.eqAngle", "args": ["$A","$B","$C","$A","$C","$B"] }
+  ],
+  "conclusions": [
+    { "kind": "geo.eqLength", "args": ["$A","$B","$A","$C"] }
+  ],
+  "ja":{
+    "short":"等角対等辺",
+    "long":"三角形の2つの角が等しければ、その対辺も等しい（二等辺三角形）。"
+  }
+}

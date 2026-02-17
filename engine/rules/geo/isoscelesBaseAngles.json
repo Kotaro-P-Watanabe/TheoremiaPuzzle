@@ -1,0 +1,13 @@
+{
+  "id": "geo.isoscelesBaseAngles",
+  "premises": [
+    { "kind": "geo.eqLength", "args": ["$A","$B","$A","$C"] }
+  ],
+  "conclusions": [
+    { "kind": "geo.eqAngle", "args": ["$A","$B","$C","$A","$C","$B"] }
+  ],
+  "ja":{
+    "short":"二等辺三角形の底角相等",
+    "long":"二等辺三角形の2つの底角は等しい。"
+  }
+}

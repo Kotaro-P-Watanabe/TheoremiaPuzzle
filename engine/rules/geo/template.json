@@ -1,0 +1,13 @@
+{
+  "id": "geo.template",
+  "premises": [
+    { "kind": "geo.template", "args": ["$A","$B","$C","$D"] }
+  ],
+  "conclusions": [
+    { "kind": "geo.template", "args": ["$A","$B","$C"] }
+  ],
+  "ja":{
+    "short":"テンプレートの定理",
+    "long":"テンプレートの定理の文章による説明を述べる。"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "geo.sssCongruence",
+  "premises": [
+    { "kind": "geo.eqLength", "args": ["$A","$B","$D","$E"] },
+    { "kind": "geo.eqLength", "args": ["$B","$C","$E","$F"] },
+    { "kind": "geo.eqLength", "args": ["$A","$C","$D","$F"] }
+  ],
+  "conclusions": [
+    { "kind": "geo.congruence", "args": ["$A","$B","$C","$D","$E","$F"] }
+  ],
+  "ja":{
+    "short":"三辺相等の合同条件",
+    "long":"3つの対応する辺がそれぞれ等しい長さなら、その三角形は合同である。"
+  }
+}

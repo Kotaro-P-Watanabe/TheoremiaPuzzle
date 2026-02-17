@@ -1,0 +1,67 @@
+{
+  "id": "geo.ambiguousCaseTriangle",
+  "premises": [
+    {
+      "kind": "geo.eqLength",
+      "args": [
+        "$A",
+        "$B",
+        "$C",
+        "$D"
+      ]
+    },
+    {
+      "kind": "geo.eqAngle",
+      "args": [
+        "$D",
+        "$E",
+        "$F",
+        "$A",
+        "$B",
+        "$C"
+      ]
+    },
+    {
+      "kind": "geo.eqLength",
+      "args": [
+        "$E",
+        "$F",
+        "$A",
+        "$B"
+      ]
+    }
+  ],
+  "conclusions": [
+    {
+      "kind": "geo.congruence",
+      "args": [
+        "$A",
+        "$B",
+        "$C",
+        "$D",
+        "$E",
+        "$F"
+      ]
+    }
+  ],
+  "ja": {
+    "short": "2辺夾角相等の合同条件(SAS) [REVIEW NEEDED]",
+    "long": "2つの対応する辺とその間の角がそれぞれ等しいなら、その三角形は合同である。 [REVIEW NEEDED]"
+  },
+  "_metadata": {
+    "source": "ProofWiki",
+    "source_url": "https://proofwiki.org/wiki/?curid=81229",
+    "license": "CC-BY-SA 3.0",
+    "auto_generated": true,
+    "confidence": 0.4,
+    "generated_at": "2026-02-17T04:36:56.158069Z",
+    "needs_review": true,
+    "review_notes": [
+      "信頼度が高くありません。パターンマッチングの結果を確認してください。",
+      "低信頼度: 変数の割り当てと論理構造を慎重に確認してください。",
+      "変数の割り当てを確認してください",
+      "前提条件と結論の論理関係を検証してください",
+      "低信頼度: 完全な手動レビューが必要です"
+    ]
+  }
+}

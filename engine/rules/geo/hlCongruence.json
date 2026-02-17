@@ -1,0 +1,16 @@
+{
+  "id": "geo.hlCongruence",
+  "premises": [
+    { "kind": "geo.rightAngle", "args": ["$A","$B","$C"] },
+    { "kind": "geo.rightAngle", "args": ["$D","$E","$F"] },
+    { "kind": "geo.eqLength", "args": ["$A","$C","$D","$F"] },
+    { "kind": "geo.eqLength", "args": ["$B","$C","$E","$F"] }
+  ],
+  "conclusions": [
+    { "kind": "geo.congruence", "args": ["$A","$B","$C","$D","$E","$F"] }
+  ],
+  "ja":{
+    "short":"直角三角形の斜辺と他の1辺（HL）",
+    "long":"斜辺と他の1辺がそれぞれ等しい2つの直角三角形は合同である。"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "proofwiki": {
+    "api_url": "https://proofwiki.org/w/api.php",
+    "categories": [
+      "Category:Triangles",
+      "Category:Congruence (Geometry)",
+      "Category:Angles",
+      "Category:Parallel Lines",
+      "Category:Perpendiculars",
+      "Category:Quadrilaterals",
+      "Category:Circles"
+    ],
+    "rate_limit_seconds": 1,
+    "user_agent": "TheoremiaBot/1.0 (Educational Purpose; https://github.com/theoremia)",
+    "max_pages_per_category": 100,
+    "retry_max_attempts": 3,
+    "retry_backoff_base": 1
+  },
+  "output": {
+    "raw_theorems": "../data/raw_theorems.json",
+    "parsed_theorems": "../data/parsed_theorems.json",
+    "generated_rules_dir": "../data/generated_rules",
+    "generated_translations_dir": "../data/generated_translations",
+    "save_progress_every_n_pages": 50
+  },
+  "parsing": {
+    "confidence_threshold_high": 0.8,
+    "confidence_threshold_medium": 0.5,
+    "confidence_threshold_low": 0.3,
+    "default_variable_names": ["$A", "$B", "$C", "$D", "$E", "$F", "$G", "$H", "$I", "$J"],
+    "skip_low_confidence": true
+  },
+  "existing_rules": {
+    "rules_directory": "../../rules/geo",
+    "translations_file": "../../translations/geo/ja.json"
+  },
+  "metadata": {
+    "include_source_url": true,
+    "include_license": true,
+    "include_generation_timestamp": true,
+    "default_license": "CC-BY-SA 3.0"
+  }
+}

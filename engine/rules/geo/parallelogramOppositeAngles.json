@@ -1,0 +1,14 @@
+{
+  "id": "geo.parallelogramOppositeAngles",
+  "premises": [
+    { "kind": "geo.parallelogram", "args": ["$A","$B","$C","$D"] }
+  ],
+  "conclusions": [
+    { "kind": "geo.eqAngle", "args": ["$D","$A","$B","$B","$C","$D"] },
+    { "kind": "geo.eqAngle", "args": ["$A","$B","$C","$C","$D","$A"] }
+  ],
+  "ja":{
+    "short":"平行四辺形の対角相等",
+    "long":"平行四辺形の対角は等しい。"
+  }
+}

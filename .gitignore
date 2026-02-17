@@ -1,0 +1,25 @@
+# --- 依存ライブラリ (各階層の node_modules をすべて無視) ---
+node_modules/
+
+# --- ビルド成果物 (プログラムが自動生成するファイル) ---
+dist/
+out/
+build/
+
+# --- Claude / AI設定 (ローカル設定が含まれるため無視) ---
+.claude/
+CLAUDE.md
+
+# --- OS・エディタ関連 ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# --- ログ・キャッシュ ---
+*.log
+.eslintcache
+.vite/
+
+# --- Windowsの特殊なファイル (ディレクトリ一覧に見えていた 'nul' など) ---
+nul

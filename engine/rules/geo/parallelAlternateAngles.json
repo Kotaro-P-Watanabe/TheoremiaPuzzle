@@ -1,0 +1,13 @@
+{
+  "id": "geo.parallelAlternateAngles",
+  "premises": [
+    { "kind": "geo.parallel", "args": ["$A","$B","$C","$D"] }
+  ],
+  "conclusions": [
+    { "kind": "geo.eqAngle", "args": ["$A","$E","$C","$D","$F","$B"] }
+  ],
+  "ja":{
+    "short":"平行線の錯角相等",
+    "long":"2直線が平行ならば、錯角は等しい。"
+  }
+}

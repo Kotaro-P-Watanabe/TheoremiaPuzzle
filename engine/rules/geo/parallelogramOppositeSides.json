@@ -1,0 +1,14 @@
+{
+  "id": "geo.parallelogramOppositeSides",
+  "premises": [
+    { "kind": "geo.parallelogram", "args": ["$A","$B","$C","$D"] }
+  ],
+  "conclusions": [
+    { "kind": "geo.eqLength", "args": ["$A","$B","$C","$D"] },
+    { "kind": "geo.eqLength", "args": ["$B","$C","$D","$A"] }
+  ],
+  "ja":{
+    "short":"平行四辺形の対辺相等",
+    "long":"平行四辺形の対辺は等しい。"
+  }
+}

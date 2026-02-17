@@ -1,0 +1,13 @@
+{
+  "id": "geo.rhombusDiagonalsPerpendicular",
+  "premises": [
+    { "kind": "geo.rhombus", "args": ["$A","$B","$C","$D"] }
+  ],
+  "conclusions": [
+    { "kind": "geo.perpendicular", "args": ["$A","$C","$B","$D"] }
+  ],
+  "ja":{
+    "short":"菱形の対角線は垂直",
+    "long":"菱形の2つの対角線は垂直に交わる。"
+  }
+}

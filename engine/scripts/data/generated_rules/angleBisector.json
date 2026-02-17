@@ -1,0 +1,45 @@
+{
+  "id": "geo.angleBisector",
+  "premises": [
+    {
+      "kind": "geo.parallel",
+      "args": [
+        "$A",
+        "$B",
+        "$C",
+        "$D"
+      ]
+    }
+  ],
+  "conclusions": [
+    {
+      "kind": "geo.eqAngle",
+      "args": [
+        "$A",
+        "$B",
+        "$C",
+        "$D",
+        "$A",
+        "$B"
+      ]
+    }
+  ],
+  "ja": {
+    "short": "平行線の錯角 [REVIEW NEEDED]",
+    "long": "平行線の錯角は等しい。 [REVIEW NEEDED]"
+  },
+  "_metadata": {
+    "source": "ProofWiki",
+    "source_url": "https://proofwiki.org/wiki/?curid=11714",
+    "license": "CC-BY-SA 3.0",
+    "auto_generated": true,
+    "confidence": 0.65,
+    "generated_at": "2026-02-17T04:36:56.159033Z",
+    "needs_review": true,
+    "review_notes": [
+      "信頼度が高くありません。パターンマッチングの結果を確認してください。",
+      "変数の割り当てを確認してください",
+      "前提条件と結論の論理関係を検証してください"
+    ]
+  }
+}

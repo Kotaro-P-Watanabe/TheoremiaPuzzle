@@ -1,0 +1,12 @@
+{
+  "id": "geo.reflexiveLength",
+  "kind": "generator/pairwiseReflexiveEqLength",
+  "premises": [
+    { "kind": "geo.pointList", "args": ["$*P"] }
+  ],
+  "conclusions": "generated",
+  "ja":{
+    "short":"線分反射律",
+    "long":"同一の線分は、長さが等しい。"
+  }
+}

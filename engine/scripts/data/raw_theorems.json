@@ -1,0 +1,80 @@
+[
+  {
+    "page_id": 82080,
+    "title": "Abi-Khuzam Inequality",
+    "categories": [
+      "MathWorld Articles",
+      "Missing Links",
+      "Named Theorems/Abi-Khuzam",
+      "Proven Results",
+      "Tidy",
+      "Triangles"
+    ],
+    "content": "== Theorem ==\n\nLet $\\triangle ABC$ be a [[Definition:Triangle (Geometry)|triangle]].\n\nThen:\n:$\\sin A \\cdot \\sin B \\cdot \\sin C \\le k A \\cdot B \\cdot C$\nwhere:\n:$A, B, C$ are measured in [[Definition:Radian|radians]]\n:$k = \\paren {\\dfrac {3 \\sqrt 3} {2 \\pi} }^3 \\approx 0 \\cdotp 56559 \\, 56245 \\ldots$\n\n=== Condition for Equality ===\n\n:$A=B=C$\n\n== Proof ==\n\n{{tidy}}\n{{MissingLinks}}\n\nFor $0 < \\alpha_i < \\pi, \\alpha_1 + \\alpha_2 + \\alpha_3 = \\pi$ we consider the function:\n:$\\map F {\\alpha_1, \\alpha_2, \\alpha_3} =  \\dfrac {\\sin \\alpha_1 \\sin \\alpha_2 \\sin \\alpha_3} {\\alpha_1 \\alpha_2 \\alpha_3}$\n\n$F$ is defined on the region $G$ in the $\\tuple {\\alpha_1, \\alpha_2, \\alpha_3}$-space consisting of the points inside the triangle with the vertices:\n\n{{begin-eqn}}\n{{eqn | l = P_1\n      | o = :=\n      | r = \\tuple {\\pi, 0, 0}\n      | c = \n}}\n{{eqn | l = P_2\n      | o = :=\n      | r = \\tuple {0, \\pi, 0}\n      | c = \n}}\n{{eqn | l = P_3\n      | o = :=\n      | r = \\tuple {0, 0, \\pi}\n      | c = \n}}\n{{end-eqn}}\n\nWe define $F$ on the [[Definition:Boundary (Geometry)|boundary]] of the triangle by:\n:$\\map F {0, \\alpha_2, \\alpha_3} = \\dfrac {\\sin \\alpha_2 \\sin \\alpha_3} {\\alpha_2 \\alpha_3}, \\alpha_2 \\neq 0, \\alpha_3 \\neq 0, \\alpha_2 + \\alpha_3 = \\pi$\n\nand analogously:\n:$\\map F {\\alpha_1, 0, \\alpha_3}$ and $\\map F{\\alpha_1, \\alpha_2, 0}$\n\nfurthermore:\n:$\\map F {\\pi, 0, 0} = \\map F {0, \\pi, 0} = \\map F {0, 0, \\pi} = 0$\n\n$F$ is now defined on a closed region $\\bar G$; it is [[Definition:Continuous Real Function|continuous]] and [[Definition:Differentiable Real Function|differentiable]] on $\\bar G$.\n\nMoreover, as $0 \\le F < 1$ there is (at least) one point in $\\bar G$ where $F$ has its maximum value.\n\nBy the [[Definition:Lagrange multiplier|usual procedure]], in view of $\\alpha_1 + \\alpha_2 + \\alpha_3 = \\pi$, a maximum satisfies:\n{{begin-eqn}}\n{{eqn | n = 6\n      | l = \\frac {\\partial F} {\\partial \\alpha_1}\n      | r = \\frac {\\partial F} {\\partial \\alpha_2}\n      | rr= = \\frac {\\partial F} {\\partial \\alpha_3} \\paren {= \\lambda}\n}}\n{{end-eqn}}\n\nIn $G$ we have:\n:$\\ds \\frac {\\partial F} {\\partial \\alpha_1} = \\frac {\\sin \\alpha_2 \\sin \\alpha_3} {\\alpha_2 \\alpha_3} \\cdot \\frac {\\alpha_1 \\cos \\alpha_1 - \\sin \\alpha_1} {\\alpha_1^2} = \\map F {\\cot \\alpha_1 - \\alpha_1^{-1} }$\nand, as $F \\ne 0$, $(6)$ implies:\n\n{{begin-eqn}}\n{{eqn | n = 7\n      | l = \\cot \\alpha_1 - \\alpha_1^{-1}\n      | r = \\cot \\alpha_2 - \\alpha_2^{-1}\n      | rr= = \\cot \\alpha_3 - \\alpha_3^{-1}\n}}\n{{end-eqn}}\n\nFor $f = \\cot \\alpha - \\alpha^{-1}$ we obtain:\n:$f' = -\\sin^{-2} \\alpha + \\alpha^{-2} < 0$\n\n$f$ is therefore a [[Definition:Decreasing/Real Function|decreasing function]] of $\\alpha$ (we have $0 > f > -\\infty$)\n\nhence $(7)$ implies\n:$\\ds \\alpha_1 = \\alpha_2 = \\alpha_3 (= \\pi / 3)$\n\nin this point we have $F = k$.\n\nWe must verify whether larger values appear on the [[Definition:Boundary (Topology)|boundary]] of $\\bar G$.\n\nBetween $P_2$ and $P_3$ yields\n:$\\ds F = \\frac {\\sin \\alpha_2 \\sin \\alpha_3} {\\alpha_2 \\alpha_3}, \\alpha_2 + \\alpha_3 = \\pi$\nand by an argument analogous to the former, but now with two factors instead of three, it follows that for the maximum on $P_2 P_3$ we have $\\alpha_2 = \\alpha_3 = \\pi / 2$ and $F = 4 / \\pi^2$, that is less than $k$.\n\nHence $F \\le k$ on $\\bar G$, which concludes the proof.\n{{qed}}\n\n{{Namedfor|Faruk Fuad Abi-Khuzam|cat = Abi-Khuzam}}\n\n== Sources ==\n\n* {{citation|author = Faruk F. Abi-Khuzam|title = Proof of Yff's Conjecture on the Brocard Angle of a Triangle|journal = Elemente der Mathematik|abbr = Elem. Math.|volume = 29|startpage = 141|endpage = 142|date = 1974}}\n* {{citation|author = O. Bottema|title = On Yff's inequality for the Brocard angle of a triangle|journal = Elemente der Mathematik|abbr = Elem. Math.|volume = 31|startpage = 13|endpage = 14|date = 1976|link=https://www.e-periodica.ch/cntmng?pid=edm-001:1976:31::173}}\n* {{BookReference|Les Nombres Remarquables|1983|François Le Lionnais|author2 = Jean Brette|prev = Mertens' Third Theorem|next = Definition:Brocard Angle}}: $0,56559 56245 \\ldots$\n* {{citation|author = Faruk F. Abi-Khuzam|author2 = Artin B. Boghossian|title = Some Recent Geometric Inequalities|journal = American Mathematical Monthly|abbr = Amer. Math. Monthly|volume = 96|startpage = 576|endpage = 589|date = 1989|jstor = 2325176}}\n\n* {{MathWorld|Abi-Khuzam Inequality|Abi-KhuzamInequality}}\n\n[[Category:Triangles]]",
+    "also_known_as": [],
+    "related_theorems": [],
+    "scraped_at": "2026-02-17T04:36:29.923094Z"
+  },
+  {
+    "page_id": 51113,
+    "title": "Altitudes of Triangle Meet at Point",
+    "categories": [
+      "Altitudes of Triangle Meet at Point",
+      "Khan Academy Articles",
+      "Orthocenters of Triangles",
+      "Proven Results",
+      "Triangles"
+    ],
+    "content": "== Theorem ==\n<onlyinclude>\nLet $\\triangle ABC$ be a [[Definition:Triangle (Geometry)|triangle]].\n\n\nThe [[Definition:Altitude of Triangle|altitudes]] of $\\triangle ABC$ all [[Definition:Intersection (Geometry)|intersect]] at the same [[Definition:Point|point]].\n</onlyinclude>\n\n== [[Altitudes of Triangle Meet at Point/Proof 1|Proof 1]] ==\n{{:Altitudes of Triangle Meet at Point/Proof 1}}\n\n== [[Altitudes of Triangle Meet at Point/Proof 2|Proof 2]] ==\n{{:Altitudes of Triangle Meet at Point/Proof 2}}\n\n== Also see ==\n\n* [[Definition:Orthocenter]]: the name given to that [[Definition:Point|point]] where the [[Definition:Altitude of Triangle|altitudes]] [[Definition:Intersection (Geometry)|intersect]]\n\n\n== Sources ==\n\n* {{BookReference|A Note Book in Pure Mathematics|1953|L. Harwood Clarke|prev = Definition:Circumcenter of Triangle|next = Definition:Orthocenter}}: $\\text {IV}$. Pure Geometry: Plane Geometry: The orthocentre\n* {{BookReference|The Concise Oxford Dictionary of Mathematics|2014|Christopher Clapham|author2 = James Nicholson|ed = 5th|edpage = Fifth Edition|prev = Definition:Altitude of Triangle|next = Definition:Orthocenter|entry = altitude}}\n* {{BookReference|The Concise Oxford Dictionary of Mathematics|2021|Richard Earl|author2 = James Nicholson|ed = 6th|edpage = Sixth Edition|prev = Definition:Altitude of Triangle|next = Definition:Orthocenter|entry = altitude|subentry = geometry}}\n\n* {{KhanAcademy|geometry-home/triangle-properties/altitudes/v/proof-triangle-altitudes-are-concurrent-orthocenter}}\n\n[[Category:Altitudes of Triangle Meet at Point]]\n[[Category:Orthocenters of Triangles]]\n[[Category:Triangles]]",
+    "also_known_as": [],
+    "related_theorems": [
+      "Definition:Orthocenter"
+    ],
+    "scraped_at": "2026-02-17T04:36:31.551341Z"
+  },
+  {
+    "page_id": 81229,
+    "title": "Ambiguous Case for Triangle Side-Side-Angle Congruence",
+    "categories": [
+      "Ambiguous Case",
+      "Ambiguous Case for Triangle Side-Side-Angle Congruence",
+      "Named Theorems",
+      "Proven Results",
+      "Triangles"
+    ],
+    "content": "== Theorem ==\n<onlyinclude>\nLet $\\triangle ABC$ be a [[Definition:Triangle (Geometry)|triangle]].\n\nLet the [[Definition:Side of Polygon|sides]] $a, b, c$ of $\\triangle ABC$ be [[Definition:Opposite (in Triangle)|opposite]] $A, B, C$ respectively.\n\n\nLet the [[Definition:Side of Polygon|sides]] $a$ and $b$ be known.\n\nLet the [[Definition:Angle|angle]] $\\angle B$ also be known.\n\nThen it may not be possible to know the value of $\\angle A$.\n\n\nThis is known as the '''[[Ambiguous Case for Triangle Side-Side-Angle Congruence|ambiguous case]]'''.\n</onlyinclude>\n\n== [[Ambiguous Case for Triangle Side-Side-Angle Congruence/Proof 1|Proof 1]] ==\n{{:Ambiguous Case for Triangle Side-Side-Angle Congruence/Proof 1}}\n\n== [[Ambiguous Case for Triangle Side-Side-Angle Congruence/Proof 2|Proof 2]] ==\n{{:Ambiguous Case for Triangle Side-Side-Angle Congruence/Proof 2}}\n\n== Also see ==\n\n* [[Ambiguous Case for Spherical Triangle]]\n\n\n== Sources ==\n\n* {{BookReference|Textbook on Spherical Astronomy|1976|W.M. Smart|ed = 6th|edpage = Sixth Edition|prev = Ambiguous Case for Spherical Triangle/Side-Side-Angle|next = Analogue Formula for Spherical Law of Cosines}}: Chapter $\\text I$. Spherical Trigonometry: $6$. ''The sine-formula.''\n* {{BookReference|The Penguin Dictionary of Mathematics|1998|David Nelson|ed = 2nd|edpage = Second Edition|prev = Definition:Solution of Triangle/Oblique Plane Triangle|next = Definition:Solution of Triangle/Right Spherical Triangle|entry = solution of triangles}}\n* {{BookReference|The Penguin Dictionary of Mathematics|2008|David Nelson|ed = 4th|edpage = Fourth Edition|prev = Definition:Solution of Triangle/Oblique Plane Triangle|next = Definition:Solution of Triangle/Right Spherical Triangle|entry = solution of triangles}}\n\n[[Category:Ambiguous Case for Triangle Side-Side-Angle Congruence]]\n[[Category:Ambiguous Case]]\n[[Category:Triangles]]\n[[Category:Named Theorems]]",
+    "also_known_as": [],
+    "related_theorems": [
+      "Ambiguous Case for Spherical Triangle"
+    ],
+    "scraped_at": "2026-02-17T04:36:32.614779Z"
+  },
+  {
+    "page_id": 11714,
+    "title": "Angle Bisector Theorem",
+    "categories": [
+      "Angle Bisector Theorem",
+      "Angle Bisectors",
+      "Euclid Book VI",
+      "Named Theorems",
+      "Proven Results",
+      "Triangles"
+    ],
+    "content": "== Theorem ==\n<onlyinclude>\nLet $\\triangle ABC$ be a [[Definition:Triangle (Geometry)|triangle]].\n\nLet $D$ lie on the [[Definition:Base of Triangle|base]] $BC$ of $\\triangle ABC$.\n\n\nThen the following are equivalent:\n\n:$(1): \\quad AD$ is the [[Definition:Angle Bisector|angle bisector]] of $\\angle BAC$\n:$(2): \\quad BD : DC = AB : AC$\n\nwhere $BD : DC$ denotes the [[Definition:Ratio|ratio]] between the [[Definition:Linear Measure|lengths]] $BD$ and $DC$.\n</onlyinclude>\n\n{{:Euclid:Proposition/VI/3}}\n\n=== [[Angle Bisector Theorem/Exterior Angle|Exterior Angle]] ===\n{{:Angle Bisector Theorem/Exterior Angle}}\n\n== Proof ==\n\n=== $(1)$ implies $(2)$ ===\n\n:[[File:Euclid-VI-3.png|300px]]\n\nLet $CE$ be drawn through $C$ [[Definition:Parallel Lines|parallel]] to $DA$.\n\nLet $BA$ be [[Definition:Production|produced]] so as to meet $CE$ at $E$.\n\nFrom {{EuclidPropLink|book = I|prop = 29|title = Parallelism implies Equal Alternate Angles}} we have that:\n:$\\angle ACE = \\angle CAD$\n\nBut {{hypothesis}}:\n:$\\angle CAD = \\angle BAD$\nand so:\n:$\\angle DAB = \\angle ACE$\n\nFrom {{EuclidPropLink|book = I|prop = 29|title = Parallelism implies Equal Corresponding Angles}}:\n:$\\angle BAD = \\angle AEC$\n\nBut from above $\\angle ACE = \\angle BAD$, so:\n:$\\angle ACE = \\angle AEC$\n\nSo from {{EuclidPropLink|book = I|prop = 6|title = Triangle with Two Equal Angles is Isosceles}}:\n:$AC = AE$\n\nSince $AD \\parallel EC$, from {{EuclidPropLink|book = VI|prop = 2|title = Parallel Transversal Theorem}}:\n:$BD : DC = BA : AE$\n\nBut $AE = AC$, so:\n:$BD : DC = AB : AC$\n{{Qed|lemma}}\n\n\n=== $(2)$ implies $(1)$ ===\n\nNow suppose $BD : DC = AB : AC$.\n\nJoin $AD$.\n\nUsing the same construction, from {{EuclidPropLink|book = VI|prop = 2|title = Parallel Transversal Theorem}}:\n:$BD : DC = AB : AE$\n\nFrom {{EuclidPropLink|book = V|prop = 11|title = Equality of Ratios is Transitive}}:\n:$BA : AC = BA : AE$\n\nSo from {{EuclidPropLink|book = V|prop = 9|title = Magnitudes with Same Ratios are Equal}}:\n:$AC = AE$\n\nSo from {{EuclidPropLink|book = I|prop = 5|title = Isosceles Triangle has Two Equal Angles}}:\n:$\\angle AEC = \\angle ACE$\n\nBut from {{EuclidPropLink|book = I|prop = 29|title = Parallelism implies Equal Corresponding Angles}}:\n:$\\angle AEC = \\angle BAD$\n\nAlso, from {{EuclidPropLink|book = I|prop = 29|title = Parallelism implies Equal Alternate Angles}}:\n:$\\angle ACE = \\angle CAD$\n\nTherefore:\n:$\\angle BAD = \\angle CAD$\nand so $AD$ has [[Definition:Angle Bisector|bisected]] $\\angle BAC$.\n{{qed}}\n\n{{Euclid Note|3|VI}}\n\n== Sources ==\n\n* {{BookReference|Euclid: The Thirteen Books of The Elements: Volume 2|1926|ed = 2nd|edpage = Second Edition|Sir Thomas L. Heath|prev = Parallel Transversal Theorem|next = Equiangular Triangles are Similar}}: Book $\\text{VI}$. Propositions\n* {{BookReference|The Penguin Dictionary of Mathematics|2008|David Nelson|ed = 4th|edpage = Fourth Edition|prev = Definition:Angle/Notation|next = Angle Bisector Theorem/Exterior Angle|entry = angle bisector theorem}}\n\n[[Category:Angle Bisector Theorem]]\n[[Category:Triangles]]\n[[Category:Named Theorems]]\n[[Category:Angle Bisectors]]",
+    "also_known_as": [],
+    "related_theorems": [],
+    "scraped_at": "2026-02-17T04:36:33.215934Z"
+  },
+  {
+    "page_id": 5491,
+    "title": "Apollonius' Theorem",
+    "categories": [
+      "Named Theorems/Apollonius",
+      "Triangles"
+    ],
+    "content": "#Redirect [[Stewart's Theorem]]\n\n[[Category:Triangles]]\n[[Category:Named Theorems/Apollonius]]",
+    "also_known_as": [],
+    "related_theorems": [],
+    "scraped_at": "2026-02-17T04:36:33.866369Z"
+  }
+]

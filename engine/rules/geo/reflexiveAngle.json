@@ -1,0 +1,12 @@
+{
+  "id": "geo.reflexiveAngle",
+  "kind": "generator/pairwiseReflexiveEqAngle",
+  "premises": [
+    { "kind": "geo.pointList", "args": ["$*P"] }
+  ],
+  "conclusions": "generated",
+  "ja":{
+    "short":"角反射律",
+    "long":"同一の角は、大きさが等しい。"
+  }
+}

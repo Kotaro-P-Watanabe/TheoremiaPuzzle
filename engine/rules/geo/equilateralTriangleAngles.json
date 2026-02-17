@@ -1,0 +1,16 @@
+{
+  "id": "geo.equilateralTriangleAngles",
+  "premises": [
+    { "kind": "geo.eqLength", "args": ["$A","$B","$B","$C"] },
+    { "kind": "geo.eqLength", "args": ["$B","$C","$C","$A"] }
+  ],
+  "conclusions": [
+    { "kind": "geo.eqAngle", "args": ["$B","$A","$C","$A","$B","$C"] },
+    { "kind": "geo.eqAngle", "args": ["$A","$B","$C","$B","$C","$A"] },
+    { "kind": "geo.eqAngle", "args": ["$B","$A","$C","$B","$C","$A"] }
+  ],
+  "ja":{
+    "short":"正三角形の3角相等",
+    "long":"正三角形の3つの角は等しい。"
+  }
+}

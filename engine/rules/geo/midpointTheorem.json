@@ -1,0 +1,15 @@
+{
+  "id": "geo.midpointTheorem",
+  "premises": [
+    { "kind": "geo.midpoint", "args": ["$M","$A","$B"] },
+    { "kind": "geo.midpoint", "args": ["$N","$B","$C"] }
+  ],
+  "conclusions": [
+    { "kind": "geo.parallel", "args": ["$M","$N","$A","$C"] },
+    { "kind": "geo.eqLength", "args": ["$M","$N","$M","$N"] }
+  ],
+  "ja":{
+    "short":"中点連結定理",
+    "long":"三角形の2辺の中点を結ぶ線分は、第3辺に平行で、その長さは第3辺の半分である。"
+  }
+}

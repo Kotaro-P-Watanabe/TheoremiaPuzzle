@@ -1,0 +1,211 @@
+[
+  {
+    "page_id": 82080,
+    "title": "Abi-Khuzam Inequality",
+    "theorem_type": "congruence_sas",
+    "detected_premises": [
+      {
+        "kind": "geo.eqLength",
+        "confidence": 0.4
+      },
+      {
+        "kind": "geo.eqAngle",
+        "confidence": 0.4
+      },
+      {
+        "kind": "geo.eqLength",
+        "confidence": 0.4
+      }
+    ],
+    "detected_conclusion": {
+      "kind": "geo.congruence",
+      "confidence": 0.4
+    },
+    "variable_count": 6,
+    "suggested_id": "geo.abiKhuzamInequality",
+    "overall_confidence": 0.4,
+    "needs_manual_review": true,
+    "notes": [
+      "信頼度が高くありません。パターンマッチングの結果を確認してください。",
+      "低信頼度: 変数の割り当てと論理構造を慎重に確認してください。"
+    ],
+    "source_data": {
+      "categories": [
+        "MathWorld Articles",
+        "Missing Links",
+        "Named Theorems/Abi-Khuzam",
+        "Proven Results",
+        "Tidy",
+        "Triangles"
+      ],
+      "also_known_as": [],
+      "related_theorems": [],
+      "scraped_at": "2026-02-17T04:36:29.923094Z"
+    }
+  },
+  {
+    "page_id": 51113,
+    "title": "Altitudes of Triangle Meet at Point",
+    "theorem_type": "congruence_sas",
+    "detected_premises": [
+      {
+        "kind": "geo.eqLength",
+        "confidence": 0.4
+      },
+      {
+        "kind": "geo.eqAngle",
+        "confidence": 0.4
+      },
+      {
+        "kind": "geo.eqLength",
+        "confidence": 0.4
+      }
+    ],
+    "detected_conclusion": {
+      "kind": "geo.congruence",
+      "confidence": 0.4
+    },
+    "variable_count": 6,
+    "suggested_id": "geo.altitudesTriangleMeet",
+    "overall_confidence": 0.4,
+    "needs_manual_review": true,
+    "notes": [
+      "信頼度が高くありません。パターンマッチングの結果を確認してください。",
+      "低信頼度: 変数の割り当てと論理構造を慎重に確認してください。"
+    ],
+    "source_data": {
+      "categories": [
+        "Altitudes of Triangle Meet at Point",
+        "Khan Academy Articles",
+        "Orthocenters of Triangles",
+        "Proven Results",
+        "Triangles"
+      ],
+      "also_known_as": [],
+      "related_theorems": [
+        "Definition:Orthocenter"
+      ],
+      "scraped_at": "2026-02-17T04:36:31.551341Z"
+    }
+  },
+  {
+    "page_id": 81229,
+    "title": "Ambiguous Case for Triangle Side-Side-Angle Congruence",
+    "theorem_type": "congruence_sas",
+    "detected_premises": [
+      {
+        "kind": "geo.eqLength",
+        "confidence": 0.4
+      },
+      {
+        "kind": "geo.eqAngle",
+        "confidence": 0.4
+      },
+      {
+        "kind": "geo.eqLength",
+        "confidence": 0.4
+      }
+    ],
+    "detected_conclusion": {
+      "kind": "geo.congruence",
+      "confidence": 0.4
+    },
+    "variable_count": 6,
+    "suggested_id": "geo.ambiguousCaseTriangle",
+    "overall_confidence": 0.4,
+    "needs_manual_review": true,
+    "notes": [
+      "信頼度が高くありません。パターンマッチングの結果を確認してください。",
+      "低信頼度: 変数の割り当てと論理構造を慎重に確認してください。"
+    ],
+    "source_data": {
+      "categories": [
+        "Ambiguous Case",
+        "Ambiguous Case for Triangle Side-Side-Angle Congruence",
+        "Named Theorems",
+        "Proven Results",
+        "Triangles"
+      ],
+      "also_known_as": [],
+      "related_theorems": [
+        "Ambiguous Case for Spherical Triangle"
+      ],
+      "scraped_at": "2026-02-17T04:36:32.614779Z"
+    }
+  },
+  {
+    "page_id": 11714,
+    "title": "Angle Bisector Theorem",
+    "theorem_type": "parallel_alternate_angles",
+    "detected_premises": [
+      {
+        "kind": "geo.parallel",
+        "confidence": 0.65
+      }
+    ],
+    "detected_conclusion": {
+      "kind": "geo.eqAngle",
+      "confidence": 0.65
+    },
+    "variable_count": 4,
+    "suggested_id": "geo.angleBisector",
+    "overall_confidence": 0.65,
+    "needs_manual_review": true,
+    "notes": [
+      "信頼度が高くありません。パターンマッチングの結果を確認してください。"
+    ],
+    "source_data": {
+      "categories": [
+        "Angle Bisector Theorem",
+        "Angle Bisectors",
+        "Euclid Book VI",
+        "Named Theorems",
+        "Proven Results",
+        "Triangles"
+      ],
+      "also_known_as": [],
+      "related_theorems": [],
+      "scraped_at": "2026-02-17T04:36:33.215934Z"
+    }
+  },
+  {
+    "page_id": 5491,
+    "title": "Apollonius' Theorem",
+    "theorem_type": "congruence_sas",
+    "detected_premises": [
+      {
+        "kind": "geo.eqLength",
+        "confidence": 0.4
+      },
+      {
+        "kind": "geo.eqAngle",
+        "confidence": 0.4
+      },
+      {
+        "kind": "geo.eqLength",
+        "confidence": 0.4
+      }
+    ],
+    "detected_conclusion": {
+      "kind": "geo.congruence",
+      "confidence": 0.4
+    },
+    "variable_count": 6,
+    "suggested_id": "geo.apollonius",
+    "overall_confidence": 0.4,
+    "needs_manual_review": true,
+    "notes": [
+      "信頼度が高くありません。パターンマッチングの結果を確認してください。",
+      "低信頼度: 変数の割り当てと論理構造を慎重に確認してください。"
+    ],
+    "source_data": {
+      "categories": [
+        "Named Theorems/Apollonius",
+        "Triangles"
+      ],
+      "also_known_as": [],
+      "related_theorems": [],
+      "scraped_at": "2026-02-17T04:36:33.866369Z"
+    }
+  }
+]

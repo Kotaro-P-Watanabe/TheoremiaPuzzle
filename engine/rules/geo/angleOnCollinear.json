@@ -1,0 +1,14 @@
+{
+  "id": "geo.angleOnCollinear",
+  "premises": [
+    { "kind": "geo.eqAngle", "args": ["$A","$B","$C","$D","$E","$F"] },
+    { "kind": "geo.collinear", "args": ["$E","$F","$G"] }
+  ],
+  "conclusions": [
+    { "kind": "geo.eqAngle", "args": ["$A","$B","$C","$D","$E","$G"] }
+  ],
+  "ja":{
+    "short":"共線点による角の置換",
+    "long":"∠ABC=∠DEFかつ点E,F,Gが共線のとき、∠ABC=∠DEGが成り立つ。"
+  }
+}
